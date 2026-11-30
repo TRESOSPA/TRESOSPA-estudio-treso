@@ -24,6 +24,7 @@ def page(path, lang, title, desc, body_class, body, alt_href, depth, og='d40-her
 <meta name="description" content="{desc}">
 <link rel="icon" href="{up}assets/logo.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="{up}assets/apple-touch-icon.png">
+<link rel="canonical" href="{SITE}/{path + '/' if path else ''}">
 <link rel="alternate" hreflang="{'en' if lang == 'es' else 'es'}" href="{SITE}{alt_href}">
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
